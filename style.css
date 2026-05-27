@@ -1,0 +1,72 @@
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: #1a1a2e;
+    color: #fff;
+}
+
+.main {
+    width: 600px;
+    height: 600px;
+    border-radius: 40px;
+    box-shadow: 0 0 20px 5px #ffd700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.stats {
+    font-size: 48px;
+    font-weight: 700;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+}
+.coin-image::before {
+    content: "🪙";
+    margin-right: 10px;
+}
+.hamster-btn {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+    outline: none;
+    transition: all 0.2s ease;
+    background-color: #007bff;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hamster-btn.green {
+    background-color: #28a745;
+}
+
+.hamster-btn.purple {
+    background-color: #6f42c1;
+}
+
+.hamster-btn:active {
+    transform: scale(0.95);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.3);
+}
+
+.hamster-btn img {
+    width: 270px;
+    height: 270px;
+    border-radius: 50%;
+}
+
+.energy-image::before {
+    margin-right: 2px;
+    content: "⚡";
+}
